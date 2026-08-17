@@ -1,0 +1,21 @@
+{
+  "name": "Reporte de Fin de Semana – Greenbrier GIMSA",
+  "short_name": "GIMSA Reportes",
+  "start_url": "./index.html#inicio",
+  "display": "standalone",
+  "background_color": "#eef2f5",
+  "theme_color": "#082d47",
+  "lang": "es",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
