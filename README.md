@@ -17,3 +17,4 @@ La app intenta compartir el PDF real mediante Web Share API. Si el navegador no 
 ## Datos
 Los reportes se almacenan localmente en IndexedDB. GitHub Pages solo sirve los archivos de la aplicación. Haz respaldos periódicos.
 \n\n## Corrección V3.1\nSe corrigió la inicialización del editor: al entrar directamente a “Nuevo reporte” se crea y carga un reporte editable. Los botones “+ Actividad”, “+ Persona” y “Guardar cambios” funcionan también al abrir la URL directamente. Los campos de actividades y nombres de guardia son editables y se guardan automáticamente en IndexedDB.\n
+## creado pro jaime arreola
